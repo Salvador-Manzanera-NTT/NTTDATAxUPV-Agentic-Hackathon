@@ -52,6 +52,6 @@ python3 -m http.server -d dist 8000
 ## Pendiente de cerrar (marcado en la wiki con «por confirmar»)
 
 - **La aplicación** (`src/pages/05_app.html`): resumen de BiciCampus publicado el 12-nov-2026 (nombre, historia y roles; sin reglas detalladas ni cambios de requisitos). Si se prefiere no revelarla hasta el día 1, restaurar el bloque «Estado: pendiente».
-- Composición del jurado y premios.
+- Aula, fecha de la sesión de setup (26-nov propuesta), composición del jurado y premios.
 - Logos: se usan `ntt-*` y `upv*` de los decks. `upv-inverso.svg` es un derivado pendiente de aprobación de la UPV y el acento UPV es provisional. **No se incluye el logo de Claude**: requiere la aprobación de Lana (Lauk & Key) antes de distribuirlo; de momento solo aparece el texto «Con el apoyo de Claude».
 - Contraste con los materiales: mantener la coherencia de horarios con `00_Plan_Hackathon_UPV.md` (CR1 17:45 y CR2 18:15 el día 2; congelación el día 3 a las 17:30).
