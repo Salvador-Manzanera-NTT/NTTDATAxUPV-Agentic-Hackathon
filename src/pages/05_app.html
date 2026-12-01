@@ -55,9 +55,28 @@
 <tr><td>Testabilidad</td><td>Todo lo que dependa del tiempo (reservas de 10 minutos, límites de uso, tarifas) debe poder simularse, para poder probarlo.</td></tr>
 </tbody></table></div>
 
+<h2 id="empezar">Cómo empezar con la aplicación</h2>
+<p>Completad primero los <a href="funcionamiento.html#antes-del-dia-1">prerrequisitos del entorno</a>. Cada equipo trabaja en <strong>un único repositorio propio creado desde la plantilla</strong>, no en el repositorio de esta wiki. Si ya tenéis repo de equipo, usad ese: no creéis otro.</p>
+<ol class="steps">
+  <li><strong>Cread el repositorio del equipo en GitHub.</strong><p>Una sola persona abre <a href="https://github.com/Salvador-Manzanera-NTT/NTTDATAxUPV-Agentic-Hackathon-Template" rel="noopener">la plantilla del hackathon</a> y pulsa <strong>Use this template → Create a new repository</strong>. Elegid el propietario, el nombre del repo del equipo y su visibilidad, y confirmad la creación. Usad la plantilla, <strong>no un fork</strong>.</p></li>
+  <li><strong>Dad acceso al equipo.</strong><p>Desde <strong>Settings → Collaborators</strong> (o <strong>Collaborators and teams</strong> en una organización), invitad al resto con permisos de escritura. Compartid la URL del nuevo repositorio con el equipo y los coaches.</p></li>
+  <li><strong>Clonad vuestro nuevo repositorio.</strong><p>Cada participante copia su URL desde <strong>Code → HTTPS</strong> y ejecuta estos comandos, sustituyendo los valores de ejemplo por los del equipo:</p>
+<codeblock>
+gh auth login
+git clone https://github.com/PROPIETARIO/REPO-DEL-EQUIPO.git
+cd REPO-DEL-EQUIPO
+claude
+</codeblock>
+  </li>
+  <li><strong>Comprobad el entorno con Claude Code.</strong><p>Iniciad sesión con vuestra cuenta de Console y ejecutad <code>/setup</code> hasta ver <strong>LISTO</strong>. Leed <code>.claude/hints/00-empieza-aqui.md</code>.</p></li>
+  <li><strong>Inicializad OpenSpec una sola vez.</strong><p>Una persona ejecuta <code>openspec init</code> en una terminal, desde la raíz del repo, elige Claude Code y hace commit y push de los archivos generados. Después, el resto ejecuta <code>git pull</code>.</p></li>
+  <li><strong>Empezad por el contexto y las épicas.</strong><p>Leed <code>E0</code> y las <a href="epicas.html">épicas publicadas</a> para que vuestro sistema de agentes prepare las historias, las specs y la implementación.</p></li>
+</ol>
+<div class="note"><svg class="icon"><use href="#i-layers"/></svg><div><h3>La plantilla no incluye la aplicación implementada</h3><p>Incluye la configuración de seguridad, presupuesto, CI y las pistas del hackathon. Vuestros agentes crean el código en <code>apps/api</code> y <code>apps/web</code>, siguiendo <code>.claude/hints/stack-y-estandares.md</code>. Una vez creados el proyecto y sus scripts, la app debe arrancar desde la raíz con <code>npm install &amp;&amp; npm run dev</code>; ese comando no funciona todavía en una copia recién creada de la plantilla.</p></div></div>
+
 <h2>Cómo prepararse mientras tanto</h2>
 <ol class="steps">
-  <li><strong>Dejad el entorno listo.</strong><p>Completad los <a href="funcionamiento.html#antes-del-dia-1">prerrequisitos</a> y asistid a la sesión de setup.</p></li>
+  <li><strong>Dejad el entorno listo.</strong><p>Completad los <a href="funcionamiento.html#antes-del-dia-1">prerrequisitos</a> y seguid los pasos para <a href="#empezar">crear y preparar el repo desde la plantilla</a>.</p></li>
   <li><strong>Leed las pistas del repo.</strong><p>Los ficheros de <code>.claude/hints/</code> no dependen de la aplicación.</p></li>
   <li><strong>Revisad las plantillas de agentes.</strong><p>Practicad el formato en <a href="agentes.html">Agentes: plantillas y guía</a> para llegar al taller con ideas.</p></li>
   <li><strong>Conoced a vuestro equipo.</strong><p>Hablad de quién se siente cómodo con qué: requisitos, tests, seguridad, pitch.</p></li>
